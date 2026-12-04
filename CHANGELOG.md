@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/alexwilson/feed-validator-action/compare/v2.0.0...v2.0.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** bump vendor/feedvalidator from `9ce274c` to `12a1050` ([#15](https://github.com/alexwilson/feed-validator-action/issues/15)) ([b148460](https://github.com/alexwilson/feed-validator-action/commit/b14846088f640cf7bd3d8909819c1cca8d1950f2))
+
 ## [2.0.0](https://github.com/alexwilson/feed-validator-action/compare/v1.1.0...v2.0.0) (2026-11-02)
 
 
